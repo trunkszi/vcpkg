@@ -1,0 +1,13 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -270,7 +270,8 @@ if (protobuf_BUILD_PROTOBUF_BINARIES)
+     if (NOT DEFINED protobuf_LIB_UPB)
+       set(protobuf_LIB_UPB libupb)
+     endif ()
+-    include(${protobuf_SOURCE_DIR}/cmake/upb_generators.cmake)
++    # The vcpkg package does not install these generators (fix-upb.patch).
++    # Keep libupb for libprotoc, but do not compile undistributed tools.
+   endif ()
+   if (protobuf_BUILD_PROTOC_BINARIES)
+     include(${protobuf_SOURCE_DIR}/cmake/protoc.cmake)

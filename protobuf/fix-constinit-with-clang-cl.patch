@@ -1,0 +1,13 @@
+diff --git a/src/google/protobuf/port_def.inc b/src/google/protobuf/port_def.inc
+--- a/src/google/protobuf/port_def.inc
++++ b/src/google/protobuf/port_def.inc
+@@ -419,5 +419,9 @@
+ // See https://godbolt.org/z/hsT9e3zs4
+ #define PROTOBUF_CONSTINIT
++#elif defined(_MSC_VER) && defined(__clang__)
++// clang-cl can reject constinit for otherwise valid protobuf globals.
++// Preserve the vcpkg clang-cl workaround for static library builds.
++#define PROTOBUF_CONSTINIT
+ #elif defined(__GNUC__) && !defined(__clang__)
+ // GCC doesn't support constinit aggregate initialization of absl::Cord.
+ #define PROTOBUF_CONSTINIT

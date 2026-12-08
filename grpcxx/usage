@@ -1,0 +1,7 @@
+grpcxx provides C++26 reflection-enabled gRPC targets:
+
+  find_package(grpcxx CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE grpcxx::client grpcxx::server grpcxx::codec_protobuf)
+
+For Protobuf code generation in a cross build, use protoc-gen-grpcxx
+from the host triplet's tools/grpcxx directory.

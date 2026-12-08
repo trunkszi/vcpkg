@@ -1,0 +1,21 @@
+{
+  "name": "zerolog",
+  "version-semver": "0.1.0",
+  "port-version": 2,
+  "description": "C++26 runtime-free ultra-low-latency structured logging library",
+  "homepage": "https://github.com/trunkszi/zerolog",
+  "license": "MIT",
+  "supports": "linux & x64",
+  "dependencies": [
+    "uarch",
+    "uring",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}

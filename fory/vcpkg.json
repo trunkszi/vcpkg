@@ -1,0 +1,12 @@
+{
+  "name": "fory",
+  "version": "1.8.0",
+  "description": "Apache Fory multi-language serialization framework (C++ runtime)",
+  "homepage": "https://fory.apache.org",
+  "license": "Apache-2.0",
+  "supports": "x64 & linux",
+  "dependencies": [
+    { "name": "vcpkg-cmake", "host": true },
+    { "name": "vcpkg-cmake-config", "host": true }
+  ]
+}

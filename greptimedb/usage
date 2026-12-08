@@ -1,0 +1,8 @@
+greptimedb provides a C++26 reflection-enabled GreptimeDB SDK:
+
+  find_package(greptimedb CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE greptimedb::greptimedb)
+
+Individual targets include greptimedb::client, greptimedb::batch,
+greptimedb::proto, greptimedb::core, greptimedb::row, greptimedb::flight,
+greptimedb::flight_ipc, greptimedb::streaming, and greptimedb::threading.

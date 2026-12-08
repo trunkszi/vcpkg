@@ -1,0 +1,16 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -483,6 +483,12 @@
+ if(BORINGSSL_ALLOW_CXX_RUNTIME)
+   add_definitions(-DBORINGSSL_ALLOW_CXX_RUNTIME)
+ endif()
++
++# GCC 16 enables libstdc++ runtime assertions at -O0. Keep the documented
++# C-runtime-only build independent of libstdc++ (AWS-LC assertions remain on).
++if(NOT BORINGSSL_ALLOW_CXX_RUNTIME)
++  add_compile_definitions(_GLIBCXX_NO_ASSERTIONS)
++endif()
+
+ string(TOLOWER "${CMAKE_BUILD_TYPE}" CMAKE_BUILD_TYPE_LOWER)
+ if(NOT FIPS)

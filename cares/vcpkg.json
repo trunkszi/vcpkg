@@ -1,0 +1,25 @@
+{
+  "name": "cares",
+  "version-semver": "0.1.0",
+  "port-version": 2,
+  "description": "C++26 header-first asynchronous DNS resolver",
+  "homepage": "https://github.com/trunkszi/cares",
+  "license": "MIT",
+  "supports": "linux & x64",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    {
+      "name": "c-ares",
+      "default-features": false
+    },
+    "uring",
+    "uarch"
+  ]
+}

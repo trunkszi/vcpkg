@@ -1,0 +1,4 @@
+nexora provides a C++26 runtime-free networking library:
+
+  find_package(nexora CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE nexora::nexora)

@@ -1,0 +1,48 @@
+{
+  "name": "grpcxx",
+  "version": "0.8.0",
+  "port-version": 5,
+  "description": "C++26 single-threaded gRPC transport and Protobuf code generator",
+  "homepage": "https://github.com/trunkszi/grpcxx",
+  "supports": "linux",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    "uarch",
+    "uring",
+    "cares",
+    "nexora",
+    "fmt",
+    "zlib",
+    "zstd",
+    "lz4",
+    "snappy",
+    {
+      "name": "protobuf",
+      "features": [
+        "libprotoc"
+      ]
+    }
+  ],
+  "license": "MIT",
+  "features": {
+    "capnproto": {
+      "description": "Enable the Cap'n Proto codec and contract generator",
+      "dependencies": [
+        "capnproto"
+      ]
+    },
+    "fory": {
+      "description": "Enable the Apache Fory codec",
+      "dependencies": [
+        "fory"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+--- a/googletest/include/gtest/internal/gtest-port.h
++++ b/googletest/include/gtest/internal/gtest-port.h
+@@ -289,7 +289,8 @@
+ #if GTEST_INTERNAL_CPLUSPLUS_LANG >= 202002L || \
+     GTEST_INTERNAL_HAS_INCLUDE(<version>)
+ #include <version>  // C++20 or <version> support.
+-#else
++#elif GTEST_INTERNAL_CPLUSPLUS_LANG < 201703L
++// Only include <ciso646> for pre-C++17, as it's deprecated in C++17 and later
+ #include <ciso646>  // Pre-C++20
+ #endif
+ 
