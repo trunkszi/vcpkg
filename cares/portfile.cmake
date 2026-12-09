@@ -3,7 +3,7 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/cares.git
-    REF 071923797713cdcb39cd964749fb6e54490d0726
+    REF 3061ad1c3cf46de686165f8b9a4e35a792f6fde5
     HEAD_REF main
 )
 file(REMOVE "${SOURCE_PATH}/vcpkg.json" "${SOURCE_PATH}/vcpkg-configuration.json")

@@ -5,7 +5,7 @@ set(VCPKG_POLICY_EMPTY_PACKAGE enabled)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/zerolog.git
-    REF 3d3b31ebac1e3f3a74c780f64fa0191296f66d11
+    REF 7caf0bd14126f3acd66319638c15ebf6841d50bf
     HEAD_REF main
 )
 

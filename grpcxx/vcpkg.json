@@ -1,7 +1,7 @@
 {
   "name": "grpcxx",
   "version": "0.8.0",
-  "port-version": 5,
+  "port-version": 6,
   "description": "C++26 single-threaded gRPC transport and Protobuf code generator",
   "homepage": "https://github.com/trunkszi/grpcxx",
   "supports": "linux",

@@ -5,7 +5,7 @@ set(VCPKG_POLICY_EMPTY_PACKAGE enabled)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/nexora.git
-    REF 7ccab356e979e8b7131827bc34bb9c5e15de8b1b
+    REF 8051bd2393e28a3029c0c0c78817623dc062bcda
     HEAD_REF main
 )
 file(REMOVE "${SOURCE_PATH}/vcpkg.json" "${SOURCE_PATH}/vcpkg-configuration.json")

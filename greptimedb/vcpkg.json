@@ -1,7 +1,7 @@
 {
   "name": "greptimedb",
   "version": "0.1.0",
-  "port-version": 2,
+  "port-version": 3,
   "description": "C++26 strongly typed GreptimeDB gRPC SDK",
   "homepage": "https://github.com/trunkszi/greptimedb",
   "supports": "linux",
