@@ -4,7 +4,7 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/grpcxx.git
-    REF f70eb8a01edd9ba50f6c1327bf9eac7dd4f199f4
+    REF 91e0d88f97936fc5ccaf396df01aeb5f08b9ef01
     HEAD_REF main
 )
 file(REMOVE "${SOURCE_PATH}/vcpkg.json" "${SOURCE_PATH}/vcpkg-configuration.json")

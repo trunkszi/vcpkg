@@ -1,7 +1,7 @@
 {
   "name": "nexora",
   "version-semver": "0.1.0",
-  "port-version": 1,
+  "port-version": 2,
   "description": "C++26 runtime-free HTTP, WebSocket, and socket library",
   "homepage": "https://github.com/trunkszi/nexora",
   "license": "MIT",

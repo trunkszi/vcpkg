@@ -1,7 +1,7 @@
 {
   "name": "cares",
   "version-semver": "0.1.0",
-  "port-version": 2,
+  "port-version": 3,
   "description": "C++26 header-first asynchronous DNS resolver",
   "homepage": "https://github.com/trunkszi/cares",
   "license": "MIT",

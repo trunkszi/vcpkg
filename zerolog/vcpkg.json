@@ -1,7 +1,7 @@
 {
   "name": "zerolog",
   "version-semver": "0.1.0",
-  "port-version": 2,
+  "port-version": 3,
   "description": "C++26 runtime-free ultra-low-latency structured logging library",
   "homepage": "https://github.com/trunkszi/zerolog",
   "license": "MIT",

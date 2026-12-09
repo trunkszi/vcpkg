@@ -5,7 +5,7 @@ set(VCPKG_POLICY_EMPTY_PACKAGE enabled)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/uring.git
-    REF d7cadd5ad9bfea0e3fce56a953b4c04e98040f7c
+    REF b249e32b1191c87f9acc4f5a36d8307a4a5de761
     HEAD_REF main
 )
 

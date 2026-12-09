@@ -4,7 +4,7 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/trunkszi/greptimedb.git
-    REF 237f6aee2f2a42a14453ff2b75abaa662989a2a8
+    REF 47b4a066973284249b1cedbdaa88f2d76621f4f4
     HEAD_REF main
 )
 set(GREPTIME_PROTO_REVISION acb247415b8f4c2f0750783dab4e1f38c71f5860)
